@@ -1,0 +1,49 @@
+{
+  "train_words": 60000,
+  "dev_words": 4000,
+  "test_words": 4000,
+  "train_positions": 241641,
+  "classes": 9,
+  "epochs": 4,
+  "training_seconds": 61.5,
+  "chosen": "window_softmax",
+  "results": {
+    "no_diacritics": {
+      "diacritic_accuracy": 0.213,
+      "dev_word_error": 0.9882,
+      "test_diacritic_accuracy": 0.2086,
+      "test_word_error": 0.987
+    },
+    "most_frequent_mark": {
+      "diacritic_accuracy": 0.3682,
+      "dev_word_error": null,
+      "test_diacritic_accuracy": 0.3663,
+      "test_word_error": null
+    },
+    "word_lookup": {
+      "diacritic_accuracy": 0.738,
+      "dev_word_error": 0.378,
+      "test_diacritic_accuracy": 0.7459,
+      "test_word_error": 0.3802
+    },
+    "window_softmax": {
+      "diacritic_accuracy": 0.7452,
+      "dev_word_error": 0.6295,
+      "test_diacritic_accuracy": 0.7432,
+      "test_word_error": 0.6248
+    }
+  },
+  "unseen_breakdown": {
+    "seen_words": 3297,
+    "unseen_words": 703,
+    "seen_share": 0.824,
+    "model": {
+      "letter_accuracy_unseen": 0.7085,
+      "word_error_unseen": 0.8549
+    },
+    "lookup": {
+      "letter_accuracy_unseen": 0.2175,
+      "word_error_unseen": 1.0
+    }
+  }
+}
